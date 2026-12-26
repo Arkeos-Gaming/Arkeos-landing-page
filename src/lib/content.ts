@@ -34,7 +34,7 @@ export const features = [
   },
   {
     title: "Tiers.",
-    body: "Rips, quests, and games earn XP. Five tiers, unlock exclusive rewards at each.\nAmethyst: cashback, streak raffle\nSapphire: monthly bonus\nRuby: fatter cashback\nEmerald: weekly bonus\nDiamond: bonus raffle entries and surprise rewards",
+    body: "Rips, quests, and games earn XP. Five tiers, unlock exclusive rewards at each.\nAmethyst: 1.5% cashback, streak rewards\nSapphire: monthly bonus\nRuby: 1.75% cashback, bigger monthly bonus\nEmerald: 2% cashback, even bigger monthly bonus, weekly bonus\nDiamond: 2.5% cashback, biggest monthly bonus, biggest weekly bonus, bonus raffle entries and surprise rewards",
   },
   {
     title: "No deposit.",
