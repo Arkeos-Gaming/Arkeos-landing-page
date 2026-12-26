@@ -497,7 +497,7 @@ background:radial-gradient(150px 95px at 100% 0%,#ffffff 0%,#ffffff 18%,#ffffff0
 <nav class="rail" aria-label="Main">
 <a href="/app/pokeballs" data-label="Pokeballs" aria-label="Pokéballs"><svg class="gi"><use href="#i-pball"/></svg></a>
 <a href="/app/game-room" data-label="Game Room" aria-label="Game Room"><svg class="gi"><use href="#i-pad"/></svg></a>
-<a href="/app/quests/" aria-current="page" data-label="Quests" aria-label="Quests"><svg class="gi"><use href="#i-scroll"/></svg></a>
+<a href="/app/quests" aria-current="page" data-label="Quests" aria-label="Quests"><svg class="gi"><use href="#i-scroll"/></svg></a>
 <a href="/app/rewards" data-label="Rewards" aria-label="Rewards"><svg class="gi"><use href="#i-gift"/></svg></a></nav>
 <main><div class="gw qvw" id="top">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -549,7 +549,7 @@ background:radial-gradient(150px 95px at 100% 0%,#ffffff 0%,#ffffff 18%,#ffffff0
 <nav class="bn" aria-label="Main">
 <a href="/app/pokeballs" aria-label="Pokéballs"><svg class="gi"><use href="#i-pball"/></svg></a>
 <a href="/app/game-room" aria-label="Game Room"><svg class="gi"><use href="#i-pad"/></svg></a>
-<a href="/app/quests/" aria-current="page" aria-label="Quests"><svg class="gi"><use href="#i-scroll"/></svg></a>
+<a href="/app/quests" aria-current="page" aria-label="Quests"><svg class="gi"><use href="#i-scroll"/></svg></a>
 <a href="/app/rewards" aria-label="Rewards"><svg class="gi"><use href="#i-gift"/></svg></a>
 <button type="button" id="bsearch" aria-label="Search" aria-expanded="false"><svg class="gi"><use href="#i-search"/></svg></button></nav>
 <script>
@@ -626,7 +626,7 @@ h+='<article class="gl qvq" data-s="'+s+'" data-id="'+esc(q.id)+'" style="--i:'+
 $('#qvDaily').innerHTML=h;$$('.qvq').forEach(tilt)}
 function renderMonthly(){var m=S.monthly,got=m.got||[],SL=m.slots||TYPES,p=got.length,goal=SL.length,s=mStatus(m),pct=p/goal*100,ty='';
 SL.forEach(function(t){var f=got.indexOf(t[0])>-1;ty+='<div class="qvty'+(f?' f':'')+'"><span class="dot"><img src="/app/img/energy/'+t[0].toLowerCase()+'.webp" alt="'+t[0]+'"></span><span class="nm h">'+t[0]+'</span><span class="ab h">'+t[1]+'</span></div>'});
-var act=s==='ready'?'<button type="button" class="pk h hot qvclaimm">Claim '+num(m.xp)+' XP</button>':s==='done'?'<button type="button" class="pk h ok" disabled>Claimed</button>':'<a class="pk h" href="/app/pokeballs/">Rip to fill a type</a>';
+var act=s==='ready'?'<button type="button" class="pk h hot qvclaimm">Claim '+num(m.xp)+' XP</button>':s==='done'?'<button type="button" class="pk h ok" disabled>Claimed</button>':'<a class="pk h" href="/app/pokeballs">Rip to fill a type</a>';
 var post=s!=='prog'?'<button type="button" class="qvghost h" id="qvPost">Post it</button>':'';
 var nm=nextMonth();$('#qvNextT').textContent='A new quest starts on '+mon(nm)+' 1';
 $('#qvMonth').innerHTML='<i class="qvborder"></i><div class="qvml"><span class="qvlive h"><i></i>'+(s==='prog'?'Live now':'Completed')+'</span><h3 class="h">'+esc(m.t)+'</h3><p class="o">'+esc(m.d)+'</p><div class="qvmp"><div class="qvmbar"><span class="qvfill" style="width:'+pct+'%"></span></div><span class="qvcnt h">'+p+' / '+goal+'</span></div><div class="qvrew"><span class="qvr gold h"><img src="/app/img/xp-icon.webp" alt="" width="114" height="114">'+num(m.xp)+' XP</span><span class="qvr h" id="qvLeft">--</span></div><div class="qvbtns">'+act+post+'</div><p class="o qvhint">'+(s==='prog'?'A new quest starts on the 1st of every month and progress starts over.':'Done for this month. The next quest starts on '+mon(nm)+' 1.')+'</p></div><div class="qvtypes">'+ty+'</div>';tick()}
@@ -636,7 +636,7 @@ for(var i=1;i<=15;i++){var d=r*15+i;dots+='<span class="qvdy'+(d<=days?' on':'')
 var ready=days>=ms&&!cl[ms],got=!!cl[ms],bx=ready?'<button type="button" class="qvbx'+(big?' big':'')+' ready" data-box="'+ms+'" aria-label="Claim the '+(big?'big':'small')+' mystery box"><svg class="ti"><use href="#i-gift"/></svg></button>':'<div class="qvbx'+(big?' big':'')+(got?' got':'')+'"><svg class="ti"><use href="#i-gift"/></svg></div>';
 rows+='<div class="qvrw"><div class="qvrow">'+dots+bx+'</div><div class="qvcap o"><span>Days '+(r*15+1)+' to '+ms+'</span><span>'+(ready?'Ready to claim':got?'Claimed':(big?'Big':'Small')+' mystery box')+'</span></div></div>'}
 var nt=days<15?(15-days)+(15-days===1?' day':' days')+' until the small mystery box':days<30?(30-days)+(30-days===1?' day':' days')+' until the big mystery box':'You made it to the big mystery box. Keep going.';
-$('#qvStk').innerHTML='<div class="qvsth"><svg class="qvfl big"><use href="#q-flame"/></svg><div class="qvsn"><h3 class="h">'+(days?days+'-day streak':'Start your streak')+'</h3><p class="o">'+nt+'</p></div><div class="qvtd"><span class="qvtdp h '+(today?'ok':'no')+'">'+(today?'Done today':'Not yet today')+'</span>'+(today?'':'<div class="qvways"><a class="pk h" href="/app/pokeballs/">Open a Pokéball</a><a class="pk h" href="/app/game-room/">Play a game</a></div>')+'</div></div><div class="qvtrk">'+rows+'</div><p class="o qvrule">A day counts when you open a Pokéball or play a game. Miss a day and the streak starts over.</p>'}
+$('#qvStk').innerHTML='<div class="qvsth"><svg class="qvfl big"><use href="#q-flame"/></svg><div class="qvsn"><h3 class="h">'+(days?days+'-day streak':'Start your streak')+'</h3><p class="o">'+nt+'</p></div><div class="qvtd"><span class="qvtdp h '+(today?'ok':'no')+'">'+(today?'Done today':'Not yet today')+'</span>'+(today?'':'<div class="qvways"><a class="pk h" href="/app/pokeballs">Open a Pokéball</a><a class="pk h" href="/app/game-room">Play a game</a></div>')+'</div></div><div class="qvtrk">'+rows+'</div><p class="o qvrule">A day counts when you open a Pokéball or play a game. Miss a day and the streak starts over.</p>'}
 function renderRaffle(){var R=S.raffle,n=new Date(),rev=new Date(n.getFullYear(),n.getMonth(),R.revealDay||15),revealed=n>=rev,g=R.grail,ld=lastDay(),left;
 var slab,note;
 if(revealed&&g)slab='<div class="qvslabm"><div class="lbl h">'+esc(g.name||'The Grail')+'</div><div class="win">'+(g.img?'<img src="'+esc(g.img)+'" alt="">':'<b class="h">!</b>')+'</div></div><span class="qvrev h">'+(g.value!=null?'Worth $'+num(g.value):'Revealed')+'</span>';
