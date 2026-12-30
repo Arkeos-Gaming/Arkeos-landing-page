@@ -15,5 +15,5 @@ export const site = {
   xHandle: "@arkeosxyz",
   email: "support@arkeos.xyz",
   supportEmail: "support@arkeos.xyz",
-  lastUpdated: "12/02/26",
+  lastUpdated: "12/30/26",
 } as const;

@@ -1,24 +1,28 @@
-# Arkeos
+# Arkeos Gaming
 
-Coming-soon waitlist and docs for [arkeos.xyz](https://arkeos.xyz).
+Landing page, docs, and gaming app for [arkeos.xyz](https://arkeos.xyz).
 
-## Before first launch
-
-**Loops waitlist** — in `src/lib/site.ts`, replace `ENTER_LOOPS_ENDPOINT_HERE` with your Loops form URL (`https://app.loops.so/api/newsletter-form/<id>`).
+Arkeos Gaming lets you play, bet and battle with real graded Pokémon cards and win real slabs and USDC. Powered by Solana. Powered by Collector Crypt.
 
 ## Stack
 
-TanStack Start, Vite, Tailwind v4. Body copy is JetBrains Mono. The lockup wordmark uses Jura (Eurostile Round analog) at 800 tracking.
+TanStack Start, Vite, Tailwind v4. Headers use Borsok. Body copy uses Nunito.
 
 ## Routes
 
-- `/` — waitlist landing
+- `/` — landing
+- `/join` — landing
 - `/docs` — overview
 - `/docs/updates` — launch log
 - `/docs/legal` — risk disclaimer, terms, privacy
+- `/app` — gaming app (Pokéballs, Game Room, quests, rewards)
 
 ## Brand
 
-The A is the official PNG (`public/logo.png`). ARKEOS / TERMINAL next to it is Jura Bold with `letter-spacing: 0.8em` (Canva tracking 800).
+The gaming logo is `public/app/img/logo-gaming.webp`. Brand colors are purple `#a90ff2`, orange `#FA6600`, amber `#FAB416`, and dark `#0d0d0d`.
 
-The page and the Open Graph card share a diagonal field: solid black in the top-left, fading to magenta-purple toward the right. The share card is `public/linkpreview.png` (lockup only, no tagline).
+The share card is `public/share-card.jpg`.
+
+## Waitlist
+
+The landing page still collects waitlist emails through Loops. The form endpoint lives in `src/lib/site.ts`.
