@@ -64,9 +64,9 @@ export const riskDisclaimer: LegalBlock = {
       ],
     },
     {
-      title: "2. Data Is Informational Only — Not a Guarantee",
+      title: "2. Figures Are Informational Only — Not a Guarantee",
       body: [
-        `Expected value (EV), profit odds, rarity odds, and slab prices shown on Arkeos are figures at a point in time. They describe averages, not a promise for any single rip, call, or sale. A Pokéball can still return less than you paid. A Game Room call can miss, and a miss keeps the stake. In Game Room slab games, a loss means the slab you put in transfers to Arkeos. Past results are not indicative of future outcomes. We make reasonable efforts to keep figures current but do not warrant that any figure is complete, error-free, or live at the moment you act on it.`,
+        `Expected value (EV), profit odds, rarity odds, and slab prices shown on Arkeos are figures at a point in time. They describe averages, not a promise for any single rip, call, or sale. A Pokéball can still return less than you paid. A Game Room call can miss, and a miss keeps what you put in. In Game Room slab games, a loss means the slab you put in transfers to Arkeos. Past results are not indicative of future outcomes. We make reasonable efforts to keep figures current but do not warrant that any figure is complete, error-free, or live at the moment you act on it.`,
       ],
     },
     {
@@ -110,7 +110,8 @@ export const termsOfService: LegalBlock = {
     {
       title: "1. What Arkeos Gaming Is",
       body: [
-        "Arkeos Gaming is a collectibles gaming app for tokenized trading cards on Solana. Pokéballs are provided by Collector Crypt and opened through Arkeos. Game Room games, quests, and rewards are ours. We do not issue the Pokéballs. Slabs put into Game Room games are held by Arkeos during play and transfer to Arkeos on a loss; outside of Game Room games, we do not custody your slabs. See the Risk Disclaimer for how rips, Game Room games, and the figures on the site can lose you money.",
+        "Arkeos Gaming is the collectibles gaming app. You can play, bet, and battle with real graded Pokémon cards and win real slabs and USDC. Pokéballs opened on Arkeos are provided by Collector Crypt, which performs the rip. Arkeos provides the interface and the Game Room games, quests, and rewards around it. We do not issue the Pokéballs.",
+        "There is no Arkeos platform balance to fund. You pay from the wallet you connect. Game payouts, cashback, and other USDC rewards are paid in USDC. See the Risk Disclaimer for how rips, Game Room games, and the figures on the site can lose you money.",
       ],
     },
     {
@@ -120,49 +121,75 @@ export const termsOfService: LegalBlock = {
       ],
     },
     {
-      title: "3. Access During Pre-Alpha",
+      title: "3. Access",
       body: [
-        "Access is currently limited and invite/waitlist-based. We may change, suspend, or revoke access at our discretion during this stage without notice, including to fix issues, manage load, or comply with legal requirements.",
+        "Some features may be limited or unavailable while they roll out. We may change, suspend, or revoke access at our discretion, including to fix issues, manage load, or comply with legal requirements. If you join the waitlist, we may email you about launch and product updates.",
       ],
     },
     {
-      title: "4. Acceptable Use",
+      title: "4. Wallets and Sign-In",
       body: [
-        "Don't: scrape or abuse Arkeos beyond normal use, attempt to reverse-engineer our systems, interfere with Arkeos's operation, or use it for unlawful purposes. We may suspend or terminate access for violations.",
+        "To use Arkeos you connect Phantom or Solflare and sign, or you sign in with Google and use an embedded wallet. You are responsible for your wallet, your signatures, and keeping access to your account. We never ask for your private keys or seed phrase. Blockchain transactions can fail, delay, or become irreversible once confirmed.",
       ],
     },
     {
-      title: "5. No Financial or Investment Advice",
+      title: "5. Pokéballs, Slabs, and Buyback",
       body: [
-        "Nothing on Arkeos is financial, investment, tax, gambling, or legal advice. See our Risk Disclaimer for full detail. You are responsible for your own decisions on any third-party platform.",
+        "Pokéballs are $25 Nova, $50 Radiant, $100 Inferno, $250 Luxe, and $500 Royal. Every pull is a real graded slab. A pull can be worth up to 50x the Pokéball price, and it can also be worth less than you paid.",
+        "Buyback is offered at 90% of the slab's value within 72 hours of the pull, paid in USDC. After that window, buyback may no longer be available. You can keep a slab or put it in play in the Game Room. Collector Crypt performs the rip and is involved in the slab and buyback flow; we do not control Collector Crypt's vaulting, fulfillment, or uptime.",
       ],
     },
     {
-      title: "6. Intellectual Property",
+      title: "6. Game Room",
       body: [
-        "Arkeos's design, code, and content are owned by Arkeos or our licensors. You may not copy, resell, or redistribute Arkeos or its data feeds without our written permission.",
+        "Game Room games have published odds. Slab Battles and Pokémon Blackjack are slab games: you put a slab in play. If you win, you keep your slab and earn USDC. If you lose, the slab transfers to Arkeos. Energy Shot and Call the Grade are bets on your next rip. A miss keeps what you put in.",
+        "Slabs you put into Game Room games are held by Arkeos for the duration of the game. Outside of Game Room games, we do not custody your slabs.",
       ],
     },
     {
-      title: "7. Disclaimer of Warranties",
+      title: "7. Quests, Rewards, and Ranks",
       body: [
-        'Arkeos is provided "as is." We don\'t guarantee Arkeos, or the data it displays, will be accurate, uninterrupted, or error-free.',
+        "Arkeos may offer quests, raffles, cashback, weekly and monthly bonuses, and XP ranks (Amethyst, Sapphire, Ruby, Emerald, and Diamond). Reward rates, eligibility, and timing can change. Buying extra raffle tickets, where offered, is optional and does not guarantee a win.",
       ],
     },
     {
-      title: "8. Limitation of Liability",
+      title: "8. Acceptable Use",
       body: [
-        "To the maximum extent permitted by law, Arkeos is not liable for indirect, incidental, or consequential damages arising from your use of Arkeos, including losses from decisions made on third-party platforms based on data shown here.",
+        "Don't: scrape or abuse Arkeos beyond normal use, attempt to reverse-engineer our systems, interfere with Arkeos's operation, cheat or exploit games or rewards, or use Arkeos for unlawful purposes. We may suspend or terminate access for violations.",
       ],
     },
     {
-      title: "9. Changes to These Terms",
+      title: "9. No Financial or Investment Advice",
+      body: [
+        "Nothing on Arkeos is financial, investment, tax, gambling, or legal advice. See our Risk Disclaimer for full detail. You are responsible for your own decisions, including rips, Game Room play, buybacks, and any third-party platform you use through Arkeos.",
+      ],
+    },
+    {
+      title: "10. Intellectual Property",
+      body: [
+        "Arkeos's design, code, and content are owned by Arkeos or our licensors. You may not copy, resell, or redistribute Arkeos without our written permission. Pokémon and related marks belong to their owners. Collector Crypt and wallet providers own their own names and services.",
+      ],
+    },
+    {
+      title: "11. Disclaimer of Warranties",
+      body: [
+        'Arkeos is provided "as is." We don\'t guarantee that Arkeos, the figures it displays, wallet connections, rips, games, buybacks, or payouts will be accurate, uninterrupted, or error-free.',
+      ],
+    },
+    {
+      title: "12. Limitation of Liability",
+      body: [
+        "To the maximum extent permitted by law, Arkeos is not liable for indirect, incidental, or consequential damages arising from your use of Arkeos, including losses from Pokéball rips, Game Room play, wallet transactions, buybacks, rewards, or third-party platforms such as Collector Crypt.",
+      ],
+    },
+    {
+      title: "13. Changes to These Terms",
       body: [
         "We may update these Terms as the product evolves. Continued use after an update means you accept the revised Terms.",
       ],
     },
     {
-      title: "10. Contact",
+      title: "14. Contact",
       body: [`Questions about these Terms: ${site.supportEmail}`],
     },
   ],
@@ -171,31 +198,35 @@ export const termsOfService: LegalBlock = {
 export const privacyPolicy: LegalBlock = {
   heading: "Privacy Policy",
   updated: site.lastUpdated,
+  intro:
+    "This policy explains what Arkeos Gaming collects when you use the site and app, and how we use it.",
   sections: [
     {
       title: "1. What We Collect",
       body: [
         "Waitlist signup: your email address, via our waitlist provider (Loops.so).",
-        "Wallet-based access (at full launch): your public wallet address, to authenticate access to Arkeos. We never ask for or store your private keys or seed phrase.",
+        "Wallet sign-in: if you connect Phantom or Solflare, we receive your public wallet address so you can use Arkeos. We never ask for or store your private keys or seed phrase.",
+        "Google sign-in: if you sign in with Google, we receive the account details needed to create and operate your Arkeos account, including the embedded wallet tied to that sign-in.",
+        "Play and rewards: wallet address, Pokéball rips, Game Room results, slabs you put in play, buybacks, quests, raffle entries, cashback, bonuses, and XP rank, as needed to run those features and pay USDC.",
         "Basic usage data: standard web logs and analytics (e.g. pages visited, device/browser type) collected through our hosting provider (Vercel) and any analytics tools we add.",
       ],
     },
     {
       title: "2. What We Don't Collect",
       body: [
-        "We don't collect private keys or seed phrases, and we don't custody your funds. Slabs you put into Game Room games are held by Arkeos for the duration of the game and transfer to Arkeos if you lose; outside of Game Room games, we do not custody your slabs. We don't require KYC to join the waitlist.",
+        "We don't collect private keys or seed phrases. There is no Arkeos platform balance, and we don't take deposits into an Arkeos account. Slabs you put into Game Room games are held by Arkeos for the duration of the game and transfer to Arkeos if you lose; outside of Game Room games, we do not custody your slabs. We don't require KYC to join the waitlist.",
       ],
     },
     {
       title: "3. How We Use It",
       body: [
-        "To send waitlist and product updates, manage access to Arkeos, understand how the product is used, and improve it. We don't sell your personal data.",
+        "To run sign-in, Pokéball rips, Game Room games, buybacks, quests, rewards, and USDC payouts; to send waitlist and product updates; to manage access to Arkeos; to understand how the product is used; and to improve it. We don't sell your personal data.",
       ],
     },
     {
       title: "4. Third-Party Processors",
       body: [
-        "We use third-party services to operate Arkeos, including Loops.so (waitlist/email) and Vercel (hosting). Each processes data under their own privacy terms in addition to this policy.",
+        "We use third-party services to operate Arkeos, including Loops.so (waitlist/email), Vercel (hosting), Collector Crypt (Pokéball rips and related slab flow), Phantom and Solflare (wallet connection), and Google (Google sign-in and the embedded wallet). Each processes data under their own privacy terms in addition to this policy. Public blockchain activity, including wallet addresses and transactions, may be visible on Solana.",
       ],
     },
     {
@@ -207,13 +238,13 @@ export const privacyPolicy: LegalBlock = {
     {
       title: "6. Data Retention",
       body: [
-        "We keep your data for as long as needed to provide Arkeos and for legitimate business purposes, or until you ask us to delete it.",
+        "We keep your data for as long as needed to provide Arkeos and for legitimate business purposes, or until you ask us to delete it. Some records, such as completed transactions, may need to be kept longer where required for security, dispute handling, or legal reasons.",
       ],
     },
     {
       title: "7. Your Rights",
       body: [
-        `Depending on where you live, you may have the right to access, correct, or delete your personal data. Contact us to make a request.`,
+        "Depending on where you live, you may have the right to access, correct, or delete your personal data. Contact us to make a request.",
       ],
     },
     {
