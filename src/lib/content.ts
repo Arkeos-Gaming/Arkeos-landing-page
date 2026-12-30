@@ -18,7 +18,7 @@ export const features = [
   },
   {
     title: "Streak.",
-    body: "Rip daily, earn a raffle entry. A bad pull still keeps your streak.",
+    body: "Rip daily to keep your streak. Hit 15 days for a small mystery box and 30 days for a big mystery box. A bad pull still keeps your streak.",
   },
   {
     title: "Weekly bonus.",
@@ -30,11 +30,11 @@ export const features = [
   },
   {
     title: "Monthly raffle.",
-    body: "Earn tickets from quests and streaks. Win the month's Grail, a real card. You can buy extra tickets.",
+    body: "Earn tickets from daily quests. Win the month's Grail, a real card. You can buy extra tickets.",
   },
   {
-    title: "Tiers.",
-    body: "Rips, quests, and games earn XP. Five tiers, unlock exclusive rewards at each.\nAmethyst: 1.5% cashback, streak rewards\nSapphire: monthly bonus\nRuby: 1.75% cashback, bigger monthly bonus\nEmerald: 2% cashback, even bigger monthly bonus, weekly bonus\nDiamond: 2.5% cashback, biggest monthly bonus, biggest weekly bonus, bonus raffle entries and surprise rewards",
+    title: "Ranks.",
+    body: "Rips, quests, and games earn XP. Five ranks, unlock exclusive rewards at each.\nAmethyst: 1.5% cashback, streak rewards\nSapphire: monthly bonus\nRuby: 1.75% cashback, bigger monthly bonus\nEmerald: 2% cashback, even bigger monthly bonus, weekly bonus\nDiamond: 2.5% cashback, biggest monthly bonus, biggest weekly bonus, bonus raffle entries and surprise rewards",
   },
   {
     title: "No deposit.",

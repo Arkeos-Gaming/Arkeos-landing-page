@@ -93,10 +93,9 @@ export function WaitlistForm({ className }: { className?: string }) {
         disabled={status === "submitting"}
         className={cn(
           "glow-ring-join h-12 min-h-12 shrink-0 rounded-pill px-8",
-          "text-sm font-medium text-fg",
+          "text-sm font-medium text-white",
           "transition-[transform,filter] duration-quick ease-out",
-          "hover:brightness-125",
-          "active:scale-press",
+          "focus-visible:outline-none",
           "disabled:opacity-60",
         )}
       >

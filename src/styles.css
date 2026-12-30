@@ -107,9 +107,13 @@
   }
 
   .glow-ring-join {
-    background: linear-gradient(180deg,#FA6600,#d63c00);color:#fff;
+    background: linear-gradient(180deg,#c04dff,#a90ff2 45%,#7d0bb8);
+    color:#fff;
     border: 2px solid #14110f;
     box-shadow: 3px 3px 0 #14110f;
+    text-shadow: 0 1px 0 #0008;
+    -webkit-text-stroke: 1px #14110f;
+    paint-order: stroke fill;
   }
 
   .card-surface {
@@ -160,7 +164,7 @@
 
   /* Winter scene for the home page top (header area through Continue
      Playing). NOT USED any more — the user asked for the landing page
-     background (pink sunburst, fixed) instead. Kept for reference;
+     background (fixed) instead. Kept for reference;
      the home top wrapper no longer applies it. */
   .winter-top {
     background: transparent;
@@ -228,7 +232,7 @@
   }
 }
 
-/* Portrait screens: use the portrait sunburst so the pink edges stay in frame. */
+/* Portrait screens: use the portrait background so the edges stay in frame. */
 @media (orientation: portrait) {
   html {
     background-image: url("/landing-bg.jpg");
@@ -261,7 +265,7 @@
   overflow: hidden;
 }
 
-/* The landing page background (pink sunburst) — fixed, so it stays
+/* The landing page background — fixed, so it stays
    put while the content scrolls over it. This is what the user
    asked for: the background from the landing page, not the winter
    scene and not black. */
@@ -295,7 +299,11 @@
 
 body::before{content:'';position:fixed;inset:0;background:url('/landing-bg.jpg') center/cover no-repeat;;z-index:-1}
 
-.glow-ring-join{transition:transform .18s ease,box-shadow .18s ease}.glow-ring-join:hover{transform:translateY(-3px) scale(1.04) rotate(-1deg);box-shadow:5px 7px 0 #14110f}.glow-ring-join:active{transform:translateY(1px) scale(.98)}
+.glow-ring-join{transition:transform .18s ease,box-shadow .18s ease,filter .18s ease,opacity .18s ease}
+.glow-ring-join:hover{transform:translateY(-3px) scale(1.04) rotate(-1deg);box-shadow:5px 7px 0 #14110f;filter:brightness(1.08)}
+.glow-ring-join:focus-visible{outline:none;box-shadow:3px 3px 0 #14110f,0 0 0 3px rgb(169 15 242 / 0.7)}
+.glow-ring-join:active{transform:translateY(1px) scale(.98);box-shadow:2px 2px 0 #14110f;filter:brightness(.96)}
+.glow-ring-join:disabled{opacity:.6;filter:grayscale(.12) brightness(.92);cursor:not-allowed;transform:none}
 
 .subtext-outline{text-shadow:2px 2px 0 #000,-1px -1px 0 #000,1px -1px 0 #000,-1px 1px 0 #000,0 3px 8px #0009!important}.headline-pop{-webkit-text-stroke:.09em #000!important;text-shadow:.06em .07em 0 #000!important}
 
